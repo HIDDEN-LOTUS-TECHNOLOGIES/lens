@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lotus Lens: open-source MTG Arena draft copilot</title>
-<meta name="description" content="Lotus Lens is a free, open-source, local-first copilot for MTG Arena Limited: draft, build, play and debrief. Reads your Player.log read-only. Bring your own AI via MCP.">
+<title>Lotus Lens: MTG Arena draft copilot</title>
+<meta name="description" content="Lotus Lens is a free, local-first copilot for MTG Arena Limited: draft, build, play and debrief. Reads your Player.log read-only.">
 <meta name="theme-color" content="#0a0a0a">
 <meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="https://lens.hiddenlotus.tech/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Lotus Lens: open-source MTG Arena draft copilot">
-<meta property="og:description" content="Draft, build, play, debrief. Local-first. Bring your own AI. By Hidden Lotus Tech.">
+<meta property="og:title" content="Lotus Lens: MTG Arena draft copilot">
+<meta property="og:description" content="Draft, build, play, debrief. Local-first. By Hidden Lotus Tech.">
 <meta property="og:url" content="https://lens.hiddenlotus.tech/">
 <meta property="og:image" content="https://lens.hiddenlotus.tech/og.jpg?v=loupe">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -39,7 +39,7 @@
   <div class="hero-bg" aria-hidden="true"><img src="assets/img/hero-lens.svg?v=616a19f2" alt="" width="1600" height="900" decoding="async"></div>
   <p class="sys">// Lab project · Transmission 001</p>
   <h1 id="t">Lotus Lens<i>.</i></h1>
-  <p class="lede">An open-source MTG Arena draft copilot. Draft, build, play and debrief, on your own machine.</p>
+  <p class="lede">An MTG Arena draft copilot. Draft, build, play and debrief, on your own machine.</p>
   <p class="by">by Hidden Lotus Tech<span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
   <div class="cta">
     <a class="btn solid" href="#install">Install <span class="soon" style="color:var(--bg);border-color:var(--bg)">Soon</span></a>
@@ -59,7 +59,6 @@
   <div class="grid" style="margin-top:4rem">
     <div class="step c-g"><h3>Local-first</h3><p>Runs on your PC. Your logs and decks stay there. No account needed.</p></div>
     <div class="step c-u"><h3>Read-only</h3><p>It only reads the <code>Player.log</code> file Arena already writes. It never touches the game, injects code or clicks for you.</p></div>
-    <div class="step c-w"><h3>Bring your own AI</h3><p>Connect Claude, Cursor or a local model (Ollama) through MCP, and ask about your draft in plain words.</p></div>
   </div>
 </section>
 
@@ -92,11 +91,11 @@
 
 <section id="pricing" aria-labelledby="price-h">
   <h2 id="price-h">Free</h2>
-  <p class="big">The full app is free, open source, and stays that way.</p>
+  <p class="big">The full app is free and stays that way.</p>
   <div class="cards">
     <article class="card p-1" aria-labelledby="p1">
       <h3 id="p1">Free</h3><p class="price">$0</p><p class="who">Free for everyone. Alpha access by application.</p>
-      <ul><li>The full app: draft, build, play, debrief</li><li>MCP for your own AI (Claude, Cursor, Ollama)</li><li>No ads, no account</li></ul>
+      <ul><li>The full app: draft, build, play, debrief</li><li>No ads, no account</li></ul>
       <p class="foot">No account needed</p>
     </article>
   </div>
@@ -109,7 +108,6 @@
   <p class="big">Every card and analysis feature stays free, for good.</p>
   <div class="grid">
     <div><h3>Fan content</h3><p>Lotus Lens is unofficial fan content. Wizards' Fan Content Policy asks that it stay free to access, and it will.</p></div>
-    <div><h3>Open source</h3><p>Open source at launch. The code goes public when Lotus Lens leaves alpha. Until then, alpha testers get it by applying.</p></div>
     <div><h3>If we ever charge</h3><p>Only for optional convenience or compute — never the analysis. Nothing is locked in.</p></div>
   </div>
 </section>
@@ -118,9 +116,9 @@
   <h2 id="faq-h">FAQ</h2>
   <details><summary>Is it allowed? Will it get me banned?</summary><p>Lotus Lens only reads the log file Arena writes, the same approach long-standing community trackers use. It never modifies, injects into or automates the game. It's unofficial and not endorsed by Wizards. Use it at your own risk.</p></details>
   <details><summary>Can I use live advice in tournaments?</summary><p class="note">Don't use live in-match advice in Qualifiers or the Arena Championship. Tournament mode turns live advice off and keeps prep and review on. Lotus Lens suggests it when it sees those events.</p></details>
-  <details><summary>What data does it read, and where does it go?</summary><p>It reads your local <code>Player.log</code> and keeps everything on your machine. There's no telemetry. Bring-your-own-AI sends only what your own assistant asks for. The optional hosted coach, when it exists, gets a minimal game summary only: never your full log, account tokens or opponent names.</p></details>
+  <details><summary>What data does it read, and where does it go?</summary><p>It reads your local <code>Player.log</code> and keeps everything on your machine. There's no telemetry. The optional hosted coach, when it exists, gets a minimal game summary only: never your full log, account tokens or opponent names.</p></details>
   <details><summary>Do I need to pay or make an account?</summary><p>No. The free version is the full app, with no account.</p></details>
-  <details><summary>Which platforms?</summary><p>Windows first (live Arena). macOS is experimental. Linux works for analysis and MCP.</p></details>
+  <details><summary>Which platforms?</summary><p>Windows first (live Arena). macOS is experimental. Linux works for analysis.</p></details>
   <details><summary>Where do the card ratings come from?</summary><p>Ratings come from 17Lands' public data, credited below, and appear for a new set from its twelfth day on Arena. Card data comes from Scryfall.</p></details>
 </section>
 </main>
@@ -131,7 +129,7 @@
       <p>Lotus Lens is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p>
       <p>Card ratings use data from <a href="https://www.17lands.com/public_datasets">17Lands</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. 17Lands is not affiliated with and does not endorse Lotus Lens.</p>
       <p>Card data from <a href="https://scryfall.com">Scryfall</a>. Not affiliated with or endorsed by Scryfall.</p>
-      <p>Open source. No trackers on this page.</p>
+      <p>No trackers on this page.</p>
       <p><a href="https://x.com/HIDDENLOTUSTECH">@HIDDENLOTUSTECH</a> · <a href="https://hiddenlotus.tech">A Hidden Lotus Tech lab project</a></p>
     </div>
     <img src="assets/img/hlt-logo-wordmark-white.png" alt="Hidden Lotus Technologies" width="96" height="99" loading="lazy">
